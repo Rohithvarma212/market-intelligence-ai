@@ -1,0 +1,69 @@
+The UI is now FINAL.
+
+Do NOT change anything related to the design.
+
+Keep EXACTLY the same:
+
+- Typography
+- Fonts
+- Font sizes
+- Colors
+- Layout
+- Sidebar
+- Navigation
+- Hero layout
+- Cards
+- Animations
+- Icons
+- Section spacing
+- Reading width
+- Borders
+- Shadows
+- Component structure
+- Responsive behavior
+- Dark mode
+- Overall visual appearance
+
+The only task is to replace the current project content with my uploaded case study.
+
+Use the uploaded Markdown document as the single source of truth.
+
+Requirements:
+
+1. Replace every placeholder title, subtitle, paragraph, metric, workflow description, architecture explanation, business impact section, conclusion, and technical explanation with the corresponding content from my uploaded case study.
+
+2. Preserve the existing section order and visual hierarchy.
+
+3. Map my case study naturally into the existing sections. If a section contains more information than currently displayed, expand that section while maintaining the existing design.
+
+4. Replace all placeholder metrics with the KPI tables and business impact values from my case study.
+
+5. Replace workflow content with the seven-stage AI automation pipeline from my case study.
+
+6. Replace architecture content with the technical architecture described in my case study.
+
+7. Replace feature descriptions with the actual platform capabilities from my case study.
+
+8. Replace the technology stack with the technologies listed in my case study.
+
+9. Replace business problem, solution, implementation phases, results, and conclusion using only the uploaded document.
+
+10. Preserve all existing React components. Only update the content passed into those components.
+
+11. Wherever the current design expects an image or diagram, use the corresponding screenshots or workflow diagrams referenced in my case study if available. Do not invent new graphics or illustrations.
+
+12. Update GitHub links, demo links, report links, PDF links, and image references using the assets from my project.
+
+13. Keep the current premium editorial design exactly as it is.
+
+14. Do not remove sections unless there is no matching content in my case study.
+
+15. If additional content from my case study fits naturally into the existing design, add it without changing the layout.
+
+16. Do not rewrite my content unless necessary for grammar or consistency.
+
+17. Keep the implementation production-ready and preserve the existing code quality.
+
+Your objective is NOT to redesign the application.
+
+Your objective is to keep the exact same premium UI while replacing all placeholder content with my AI Process Automation Platform case study from the uploaded Markdown document.

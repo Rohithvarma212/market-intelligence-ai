@@ -1,0 +1,101 @@
+IMPORTANT: The current project UI is FINAL.
+
+I have uploaded two files:
+
+1. app/page.tsx
+2. constants/market-signal-data.ts
+
+These files represent the latest version of my portfolio website.
+
+Do NOT redesign or regenerate the project.
+
+Do NOT modify:
+
+- Layout
+- Typography
+- Fonts
+- Font sizes
+- Colors
+- Sidebar
+- Hero design
+- Cards
+- Section order
+- Animations
+- Icons
+- Spacing
+- Reading width
+- Borders
+- Shadows
+- Responsive behavior
+- Dark mode
+- Component structure
+- Navigation
+- Footer
+- React architecture
+- CSS
+- Tailwind classes
+
+The UI is completely approved.
+
+Your only task is to replace the CONTENT.
+
+Use my uploaded case study and supporting documents as the ONLY source of truth.
+
+Replace every piece of placeholder content with the information from my case study, including:
+
+- Hero title
+- Hero subtitle
+- Executive Summary
+- Business Context
+- Business Problem
+- Proposed Solution
+- Technology Stack
+- Workflow
+- Architecture
+- Platform Features
+- AI Pipeline
+- Technical Implementation
+- KPI Metrics
+- Business Impact
+- Results
+- Challenges
+- Learnings
+- Conclusion
+- GitHub links
+- Demo links
+- Images
+- Report screenshots
+- Workflow screenshots
+- Architecture diagrams
+
+Preserve the exact same UI and map my case study naturally into the existing sections.
+
+Do not remove sections unless there is absolutely no corresponding content in my case study.
+
+If a section requires more content, expand only the text while preserving the existing layout.
+
+Do not invent information.
+
+Do not summarize my content.
+
+Do not shorten my content unnecessarily.
+
+Do not create new sections unless they already exist in the design.
+
+Update every imported component that still contains placeholder text so the entire website consistently displays my uploaded case study.
+
+Analyze the entire project and identify every component that displays content.
+
+Replace all hardcoded placeholder text across the project with the corresponding information from my uploaded case study.
+
+If the content is stored in constants/market-signal-data.ts, update that file.
+
+If any components contain hardcoded content, update those components as well.
+
+Do not leave any old placeholder text anywhere in the application.
+
+The final result should look visually IDENTICAL to the current website, but every piece of content should come from my uploaded case study.
+
+Before making changes, first identify every file that requires updating, then update only those files.
+
+Do not modify any files that are purely responsible for UI or styling.
